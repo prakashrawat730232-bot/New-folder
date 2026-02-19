@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>Document</title>
+   <style>
+      *{
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: Arial;
+      }
+
+      header{
+         background: #ebe6e6;
+         display: flex;
+         justify-content: space-between;
+         padding: 20px 40px;
+         align-items: center;
+      }
+
+      header h1{
+         color: blue;
+      }
+
+      nav{
+         display: flex;
+         gap:15px;
+      }
+      nav a{
+         text-decoration: none;
+         color: white;
+         padding: 10px;
+         cursor: pointer;
+         transition: 0.3s;
+         background: black;
+         border-radius: 10px;
+      }
+
+      nav a:hover {
+         transform: scale(1.1);
+         background: white;
+         color: black;
+      }
+
+      .hero {
+         background: #ebe6e6;
+         height: 30vh;
+         padding: 30px 40px;
+      }
+
+      .hero h2 {
+         letter-spacing: 2px;
+         font-size: 30px;
+      }
+
+      .hero p {
+         padding: 10px 0;
+      }
+
+      .cv{
+         background: blue;
+         color: white;
+         padding: 5px 13px;
+         font-weight: bold;
+         border: none;
+         cursor: pointer;
+         transition: 0.3s;
+         border-radius: 10px;
+      }
+
+      .cv:hover{
+         transform: scale(1.1);
+         background: red;
+      }
+
+      .contact{
+         background:#dad3d3;
+         font-weight: bold;
+         border: none;
+         border-radius: 10px;
+         padding: 5px 13px;
+         margin: 10px;
+         cursor: pointer;
+         transition: 0.3s;
+      }
+      .contact:hover{
+         background: blue;
+         transform: scale(1.1);
+         color: white;
+      }
+
+      .about {
+         display: flex;
+         justify-content: space-between;
+       padding: 20px 30px;
+         background: rgb(226, 216, 216);
+      }
+
+      .about p{
+            padding: 5px 0;
+      }
+
+      .cards{
+       display: flex;
+       justify-content: space-between;
+       align-items: center;
+       background: white;
+       gap: 20px;
+      padding: 20px;
+      border-radius: 15px;
+      box-shadow: 5px 10px 15px gray;
+      }
+
+      .card span{
+          font-weight: bold;
+          font-size: 15px;
+      }
+
+      .card1 p{
+         color: blue;
+         font-weight: bold;
+         font-size: 20px;
+      }
+
+      .card2 p {
+         font-size: 20px;
+         font-weight: bold;
+      }
+
+      .skills-section{
+         background: rgb(219, 213, 213);
+      }
+
+
+      .skills-section h3{
+         text-align: center;
+         padding: 5px;
+         font-size: 20px;
+         letter-spacing: 2px;
+      }
+      
+      .skills {
+         display: flex;
+         justify-content: space-between;
+         padding: 10px 20px;
+      }
+
+
+      .skills h4 {
+         background: rgb(219, 214, 214);
+         padding: 10px 20px;
+         border-radius: 10px;
+         box-shadow: 0 10px 13px gray;
+         transition: 0.3s;
+         cursor: pointer;
+      }
+
+      .skills h4:hover{
+         transform: scale(1.1);
+         background: rgb(151, 147, 147);
+         color: white;
+      }
+   </style>
+</head>
+<body>
+   <header>
+      <h1>Portfolio</h1>
+      <nav>
+         <a href="#">Home</a>
+         <a href="#">About</a>
+         <a href="#">Skills</a>
+         <a href="#">Projects</a>
+         <a href="#">Contact</a>
+      </nav>
+   </header>
+<hr>
+   <section class="hero">
+      <h2>Hi, I'm Your Name</h2>
+      <p>Frontend Developer</p>
+
+      <button class="cv">Download CV</button>
+      <button class="contact">Contact ME</button>
+   </section>
+<hr>
+   <section class="about">
+      <div class="about-content">
+         <h3>About Me</h3>
+         <p>I  am a passionate Web Developer<br>
+         with a keen interest in building<br>
+      modern web experiences and projects.</p>
+      </div>
+<div class="cards">
+      <div class="card">
+         <h4>Experience</h4>
+         <p><span>1+</span>Years</p>
+      </div>
+
+      <div class="card1">
+         <h4>Projects</h4>
+         <p>20+</p>
+      </div>
+
+      <div class="card2">
+         <h4>Clients</h4>
+         <p>15+</p>
+      </div>
+</div>
+   </section>
+<hr>
+   <section class="skills-section">
+      <h3>Skills</h3>
+      <div class="skills">
+         <h4><b>HTML</b></h4>
+         <h4>CSS</h4>
+         <h4>JavaScript</h4>
+         <h4>React</h4>
+      </div>
+   </section>
+</body>
+</html>
